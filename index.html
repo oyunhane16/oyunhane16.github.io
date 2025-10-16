@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Oyunhane – Super Smash | Resmi Açılış Sayfası</title>
+    <meta name="description"
+        content="Oyunhane'nin mobil arcade oyunu Super Smash: hızlı refleks, kolay kontrol ve rekabetçi deneyim bir arada." />
+    <meta name="theme-color" content="#111827" />
+    <link rel="icon" href="assets/favicon.png" />
+    <style>
+        :root {
+            --bg: #0b1020;
+            --card: #101733;
+            --muted: #9aa4c7;
+            --text: #e8ecff;
+            --accent: #7c3aed;
+            --accent-2: #22d3ee
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', system-ui, sans-serif;
+            color: var(--text);
+            background: var(--bg);
+            line-height: 1.6
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none
+        }
+
+        img {
+            max-width: 100%;
+            display: block
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            backdrop-filter: blur(10px);
+            background: rgba(11, 16, 32, .7);
+            border-bottom: 1px solid rgba(255, 255, 255, .06)
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 14px 0
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: .8rem
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            border-radius: 8px
+        }
+
+        .brand-title {
+            font-weight: 700;
+            font-size: 1.2rem
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            gap: 2rem;
+            padding: 64px 0
+        }
+
+        .hero h1 {
+            font-size: clamp(32px, 5vw, 56px);
+            line-height: 1.1;
+            margin: .2rem 0 .8rem
+        }
+
+        .hero p {
+            color: var(--muted)
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: .4rem;
+            background: linear-gradient(90deg, var(--accent), var(--accent-2));
+            border: none;
+            border-radius: 12px;
+            padding: .9rem 1.2rem;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+            transition: .2s
+        }
+
+        .btn:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 20px rgba(124, 58, 237, .25)
+        }
+
+        .section {
+            padding: 56px 0
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px
+        }
+
+        .card {
+            background: linear-gradient(180deg, rgba(255, 255, 255, .06), rgba(255, 255, 255, .02));
+            border: 1px solid rgba(255, 255, 255, .08);
+            border-radius: 18px;
+            padding: 18px
+        }
+
+        .card h3 {
+            margin-top: .4rem
+        }
+
+        .muted {
+            color: var(--muted)
+        }
+
+        footer {
+            border-top: 1px solid rgba(255, 255, 255, .06);
+            padding: 28px 0;
+            text-align: center;
+            color: #cbd5e1
+        }
+
+        @media(max-width:900px) {
+            .hero {
+                grid-template-columns: 1fr;
+                text-align: center
+            }
+
+            .hero img {
+                margin: 0 auto
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <nav>
+                <div class="brand">
+                    <img src="assets/logo.png" alt="Oyunhane Logo" class="logo" />
+                    <span class="brand-title">Oyunhane</span>
+                </div>
+                <a href="#contact" class="btn" style="font-size:.9rem;">İletişim</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero container">
+            <div>
+                <h1>Super Smash ile reflekslerine meydan oku</h1>
+                <p>Oyunhane'nin geliştirdiği <strong>Super Smash</strong>, tek dokunuşla oynayabileceğin hızlı tempolu
+                    bir mobil arcade deneyimi sunar. Hemen ekran görüntülerine göz at!</p>
+                <div style="margin-top:1.4rem;display:flex;gap:.6rem;flex-wrap:wrap">
+                    <a href="#screens" class="btn">Ekran Görüntüleri</a>
+                    <a href="#contact" class="btn"
+                        style="background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2)">İletişim</a>
+                </div>
+            </div>
+            <img src="assets/logo.png" alt="Super Smash oyun içi görsel" width="500" height="500"
+                style="border-radius: 10px;" frameborder="0" allowfullscreen />
+        </section>
+
+        <section id="features" class="section container">
+            <h2>Öne Çıkan Özellikler</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Yüksek Performans</h3>
+                    <p class="muted">Optimize edilmiş dokunma ve akıcı animasyonlarla yüksek FPS deneyimi.</p>
+                </div>
+                <div class="card">
+                    <h3>Basit Kontrol</h3>
+                    <p class="muted">Tek dokunuşla oyna, yüksek skor için reflekslerini geliştir.</p>
+                </div>
+                <div class="card">
+                    <h3>Rekabetçi Ruh</h3>
+                    <p class="muted">Arkadaşlarına meydan oku, skor tablosunda zirveye çık.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="screens" class="section container">
+            <h2>Ekran Görüntüleri</h2>
+            <p class="muted">Oyun içi görüntüler yakında eklenecek. Güncellemeleri takip et!</p>
+            <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-top:16px">
+                <img src="assets/screen-1.png" alt="Super Smash oyun ekranı 1" />
+                <img src="assets/screen-2.png" alt="Super Smash oyun ekranı 2" />
+                <img src="assets/screen-3.png" alt="Super Smash oyun ekranı 3" />
+            </div>
+        </section>
+
+        <section id="contact" class="section container">
+            <h2>İletişim</h2>
+            <p class="muted">İş birlikleri, basın veya soru için bizimle iletişime geçin.</p>
+            <a class="btn" href="mailto:ekrcstore@gmail.com">ekrcstore@gmail.com</a>
+        </section>
+    </main>
+
+    <footer>
+        © <span id="year"></span> Oyunhane. Tüm hakları saklıdır.
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+
+</html>
